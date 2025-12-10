@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>City Gallery</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <a href="index.html" class="logo-container">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                </svg>
+            </div>
+            <span class="logo-text">PhotoGallery</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery1.html">Nature Gallery</a>
+            <a href="gallery2.html" class="active">City Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="gallery-section">
+        <h1 class="gallery-title">City Gallery</h1>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="images/c1.jpg" alt="Urban Skyline" />
+                <div class="gallery-description">
+                    <h3>Urban Skyline</h3>
+                    <p>Modern skyscrapers reaching towards the clouds, showcasing the architectural marvels of city life.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/c2.jpg" alt="City Streets" />
+                <div class="gallery-description">
+                    <h3>City Streets</h3>
+                    <p>Bustling avenues filled with life, where the rhythm of urban existence never stops.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/c3.jpg" alt="Night City Lights" />
+                <div class="gallery-description">
+                    <h3>Night City Lights</h3>
+                    <p>Illuminated streets and neon signs creating a vibrant tapestry of urban nightlife.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/c4.jpg" alt="Historic Architecture" />
+                <div class="gallery-description">
+                    <h3>Historic Architecture</h3>
+                    <p>Timeless buildings that tell stories of the past, standing proudly in modern cities.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/c5.jpg" alt="City Bridge" />
+                <div class="gallery-description">
+                    <h3>City Bridge</h3>
+                    <p>Elegant structures connecting neighborhoods, symbols of unity and progress.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/c6.jpg" alt="Metropolitan View" />
+                <div class="gallery-description">
+                    <h3>Metropolitan View</h3>
+                    <p>A panoramic perspective of urban landscapes, where dreams and opportunities converge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2025 My Photo Gallery</p>
+</footer>
+<script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mainNav.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = mainNav.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+            });
+        });
+    }
+</script>
+</body>
+</html>
+

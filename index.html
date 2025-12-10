@@ -1,0 +1,73 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>My Photo Gallery - Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <a href="index.html" class="logo-container">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                </svg>
+            </div>
+            <span class="logo-text">PhotoGallery</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav id="mainNav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery1.html">Nature Gallery</a>
+            <a href="gallery2.html">City Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Capture Life's Beautiful Moments</h1>
+            <p class="hero-subtitle">Explore stunning photography collections featuring nature's wonders, urban landscapes, and captivating moments frozen in time.</p>
+            <p class="hero-description">From breathtaking mountain vistas to vibrant cityscapes, discover a curated selection of high-quality photographs that tell stories and inspire wonder.</p>
+            <div class="hero-buttons">
+                <a href="gallery1.html" class="btn btn-primary">View Nature Gallery</a>
+                <a href="gallery2.html" class="btn btn-secondary">Explore City Gallery</a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2025 My Photo Gallery</p>
+</footer>
+<script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mainNav.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = mainNav.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+            });
+        });
+    }
+</script>
+</body>
+</html>

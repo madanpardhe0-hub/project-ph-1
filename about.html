@@ -1,0 +1,80 @@
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>About</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <a href="index.html" class="logo-container">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                </svg>
+            </div>
+            <span class="logo-text">PhotoGallery</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="gallery1.html">Nature Gallery</a>
+            <a href="gallery2.html">City Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="about-section">
+        <div class="about-container">
+            <h1>About PhotoGallery</h1>
+            <p class="about-intro">PhotoGallery is a curated collection of stunning photographs celebrating the beauty of our world. From serene nature landscapes to vibrant cityscapes, we showcase moments that inspire and captivate.</p>
+            
+            <div class="about-cards">
+                <div class="about-card">
+                    <h3>Our Mission</h3>
+                    <p>To showcase exceptional photography that highlights the diversity and wonder of nature and urban life, inspiring viewers through visual storytelling.</p>
+                </div>
+                <div class="about-card">
+                    <h3>What We Offer</h3>
+                    <p>Explore our Nature Gallery featuring breathtaking landscapes, and our City Gallery showcasing vibrant urban life and architectural marvels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2025 My Photo Gallery</p>
+</footer>
+<script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mainNav.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = mainNav.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+            });
+        });
+    }
+</script>
+</body>
+</html>
+

@@ -1,0 +1,111 @@
+<!-- gallery1.html (Nature Gallery) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Nature Gallery</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <a href="index.html" class="logo-container">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                </svg>
+            </div>
+            <span class="logo-text">PhotoGallery</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery1.html" class="active">Nature Gallery</a>
+            <a href="gallery2.html">City Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="gallery-section">
+        <h1 class="gallery-title">Nature Gallery</h1>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="images/n1.jpg" alt="Mountain Landscape" />
+                <div class="gallery-description">
+                    <h3>Mountain Landscape</h3>
+                    <p>Majestic peaks reaching towards the sky, capturing the raw beauty of untouched wilderness.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/n2.jpg" alt="Forest Path" />
+                <div class="gallery-description">
+                    <h3>Forest Path</h3>
+                    <p>A serene trail winding through ancient trees, where sunlight filters through the canopy.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/n3.jpg" alt="Ocean Sunset" />
+                <div class="gallery-description">
+                    <h3>Ocean Sunset</h3>
+                    <p>Golden hour paints the sky as waves gently kiss the shore in perfect harmony.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/n4.jpg" alt="Mountain Lake" />
+                <div class="gallery-description">
+                    <h3>Mountain Lake</h3>
+                    <p>Crystal clear waters reflecting the surrounding peaks in a mirror of natural perfection.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/n5.jpg" alt="Wildflowers" />
+                <div class="gallery-description">
+                    <h3>Wildflowers</h3>
+                    <p>A vibrant meadow bursting with colorful blooms, nature's own masterpiece.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/n6.jpg" alt="Waterfall" />
+                <div class="gallery-description">
+                    <h3>Waterfall</h3>
+                    <p>Powerful cascades of water creating mist and rainbows in the heart of nature.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2025 My Photo Gallery</p>
+</footer>
+<script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mainNav.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = mainNav.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+            });
+        });
+    }
+</script>
+</body>
+</html>
+
+<!-- gallery2.html (City Gallery) -->
